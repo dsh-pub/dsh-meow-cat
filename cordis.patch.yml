@@ -1,0 +1,14 @@
+# dsh-meow-cat bundle patch.
+#
+# Applied as one layer over the dsh-base / dsh-web-app layers when this package
+# is listed in the profile's `dsh.profile.bundles` (which `dsh plugin add`
+# reconciles automatically from the `dsh.bundle.patch` declaration).
+#
+# A single dual-face row: the node half (lib/index.js) counts finished
+# conversation turns and serves a status endpoint, and the browser half
+# (lib/client.js) — discovered from the package's `dsh.client` metadata —
+# polls that endpoint and runs the cat. Both halves come from the one package
+# name below.
+- insert:
+    - id: meow-cat
+      name: dsh-meow-cat

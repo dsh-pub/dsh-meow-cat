@@ -1,0 +1,51 @@
+{
+  "name": "dsh-meow-cat",
+  "version": "0.1.0",
+  "description": "A cat runs across the bottom of the DeepSeek Harness web UI with a synthesized meow every time a conversation turn ends.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "inject": [],
+      "immediately": true
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "plugin",
+    "bundle",
+    "cat",
+    "meow",
+    "overlay"
+  ],
+  "author": "OneeMe",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dsh-pub/dsh-meow-cat.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dsh-pub/dsh-meow-cat/issues"
+  },
+  "homepage": "https://github.com/dsh-pub/dsh-meow-cat#readme"
+}
